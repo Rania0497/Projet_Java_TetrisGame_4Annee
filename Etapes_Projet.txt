@@ -1,0 +1,39 @@
+1. JDK
+javac -version //En premier car sert à construire un programme (texte .java (humain) -> fichier .class (bytecode))
+java -version  //En deuxiemme car sert à exécuter un programme.
+
+2. JavaFX
+https://gluonhq.com/products/javafx/
+Pour telecharger, attention choisir la version compatible avec le JDK, puis choisir le SDK (pour debutant, tout est deja pret on a qu'a coder et lance le programme) pas le JMODS (pour avancé, modules qu'on rassemble soit meme pour créer une version spéciale de Java)
+
+3. Creer le projet et y ajouter JavaFX (Eclipse sait compiler ton code)
+Creer le projet
+Clic droit sur le projet
+Dans le menu qui apparaît, sélectionner Build Path -> Configure Build Path -> Libraries, ou bien aller dans Properties -> Java Build Path -> Libraries
+Cliquer sur Classpath puis sur Add External JARs, ouvrir le dossier avec lequel s'est installer JavaFX et aller au dossier lib et y selectionner tous les fichiers
+Cliquer sur Apply and Close
+Pour s'assurer que les fichiers ont bien été, Cliquez sur la petite flèche ▶ à côté du projet, et cliquer sur Referenced Libraries
+
+4. Code
+Dans src creer le package puis les 4classes
+- Class1 Shape
+Tous les types de pièces du Tetris (L, Z, T, carré, etc.).
+- Class2 Piece
+La pièce actuelle qui tombe sur le plateau.
+- Class3 Board
+Le plateau de jeu où toutes les pièces tombent.
+Direction ou je vait mettre la piece quand elle tombe.
+- Class4 Score
+- Class5(main) TetrisGame
+Le jeu complet avec l’interface graphique.
+Crée la fenêtre du jeu.
+Gère les touches du clavier pour déplacer ou tourner la pièce.
+
+5. Configurer les arguments VM pour JavaFX Indique a eclipse ou se trouvent les fichiers javafx (dit à JVM où trouver JavaFX au runtime)
+Clic droit sur TetrisGame.java (c'est le programme main), puis cliquer sur Run As -> Run Configuration
+Une fenetre s'ouvre, Cliquer sur l'onglet Arguments (deuxième onglet) puis Dans la grande zone VM arguments (en bas), collez ce texte : --module-path "CHEMIN_VERS_JAVAFX\lib" --add-modules javafx.controls,javafx.fxml
+⚠️ ATTENTION : Remplacer CHEMIN_VERS_JAVAFX par le vrai chemin où se trouve lib de JavaFX ! Le mien est : C:\Users\pc\Downloads\openjfx-21.0.9_windows-x64_bin-sdk\javafx-sdk-21.0.9
+Dans la meme fenetre, cliquer sur Apply puis sur Run
+
+Acronymes
+SDK (Software Development Kit)
